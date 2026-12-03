@@ -1,0 +1,6 @@
+id=hyperos_keyboard_gap_fix
+name=Keyboard Gap Fix
+version=v1.1
+versionCode=110
+author=Haoyu-UT (original module), Codex (PixelOS 17 update)
+description=Removes IME caption bar spacing without leaving a hidden Launcher IME switcher touch region. Tested on PixelOS 17 with Pixel Launcher.
