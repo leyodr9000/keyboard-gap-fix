@@ -20,4 +20,4 @@ ZIP 生成在 build 目录。
 
 在搭载 PixelOS 17 的小米 15 上即时应用后，实测搜狗魅族版和 Gboard 都启用时，原来的两个误触位置均未切换输入法。未实机重启验证。
 
-基于 Haoyu-UT 的 [Keyboard Gap Fix](https://github.com/Haoyu-UT/HyperOS-Tweak-Modules/tree/main/keyboard-gap-fix)，上游许可证见 [LICENSE.upstream](LICENSE.upstream)。
+基于 Haoyu-UT 的 [Keyboard Gap Fix](https://github.com/Haoyu-UT/HyperOS-Tweak-Modules/tree/main/keyboard-gap-fix)。本项目沿用 [MIT 许可证](LICENSE)，并保留上游版权声明。
